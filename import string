@@ -1,0 +1,15 @@
+import random
+import string
+
+def generate_short_url():
+    # Use 6 characters for the short link
+    length = 6
+    # Combine all letters and numbers
+    characters = string.ascii_letters + string.digits
+    # Randomly pick characters and join them together
+    short_url = ''.join(random.choice(characters) for i in range(length))
+    return short_url
+
+# This line calls the function and prints the result
+print(f"Your short URL is: {generate_short_url()}")
+
